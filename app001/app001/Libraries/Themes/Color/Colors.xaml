@@ -1,0 +1,27 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!--  Màu chính  -->
+    <Color x:Key="PrimaryBrush">#1565C0</Color>
+    <Color x:Key="PrimaryDarkBrush">#0D47A1</Color>
+    <Color x:Key="PrimarySoftBrush">#E3F2FD</Color>
+    <!--  Màu nền  -->
+    <Color x:Key="AppBgBrush">#F4F7FB</Color>
+    <Color x:Key="SurfaceBrush">#FFFFFF</Color>
+    <!--  Màu viền  -->
+    <Color x:Key="BorderBrush">#D0DAE6</Color>
+    <!--  Màu chữ  -->
+    <Color x:Key="TextPrimaryBrush">#1F2D3D</Color>
+    <Color x:Key="TextSecondaryBrush">#5B6B7D</Color>
+    <Color x:Key="OnPrimaryBrush">#FFFFFF</Color>
+    <!--  Màu trạng thái  -->
+    <Color x:Key="SuccessBrush">#2E7D32</Color>
+    <Color x:Key="WarningBrush">#F9A825</Color>
+    <Color x:Key="DangerBrush">#D32F2F</Color>
+    <Color x:Key="OffBrush">#B0BEC5</Color>
+    <!--
+        .
+        .
+        .
+    -->
+    <!--  Màu theo vài trò  -->
+    <SolidColorBrush x:Key="AdminBrush" Color="#FF5722" />
+</ResourceDictionary>
