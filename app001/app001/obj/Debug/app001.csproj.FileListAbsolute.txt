@@ -3,7 +3,6 @@ C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\bin\Debug\app001.exe
 C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\bin\Debug\app001.pdb
 C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\app001.csproj.AssemblyReference.cache
 C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\Libraries\Themes\Styles\ButtonStyle.baml
-C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\Libraries\Themes\Styles\StatusStyles.baml
 C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\Libraries\Themes\Styles\PanelStyle.baml
 C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\Libraries\Themes\Styles\TextStyle.baml
 C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\Libraries\Themes\Styles\InputStyle.baml
@@ -22,3 +21,4 @@ C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\app001.csproj.G
 C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\app001.csproj.CoreCompileInputs.cache
 C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\app001.exe
 C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\app001.pdb
+C:\Users\VIASPC-00\Desktop\app001\app001\app001\app001\obj\Debug\Libraries\Themes\Styles\StatusStyle.baml

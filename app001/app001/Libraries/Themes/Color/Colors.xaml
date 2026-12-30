@@ -23,5 +23,5 @@
         .
     -->
     <!--  Màu theo vài trò  -->
-    <SolidColorBrush x:Key="AdminBrush" Color="#FF5722" />
+    
 </ResourceDictionary>

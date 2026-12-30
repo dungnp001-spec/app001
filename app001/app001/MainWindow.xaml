@@ -15,6 +15,19 @@
             <RowDefinition Height="25" />
             <!--  footer  -->
         </Grid.RowDefinitions>
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="120" />
+                <!--  Logo  -->
+                <ColumnDefinition Width="*" />
+                <!--  Title  -->
+                <ColumnDefinition Width="Auto" />
+                <!--  User Info  -->
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0" Background="{StaticResource PrimaryDarkBrush}">
+                <Image Source="/Libraries/Images/VIAS_logo_transparent.png" Width="100" Height="40" Margin="0,10,0,10" />
+            </StackPanel>
+        </Grid>
         <Grid Grid.Row="1">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="150" />

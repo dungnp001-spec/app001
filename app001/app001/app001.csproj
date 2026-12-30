@@ -64,7 +64,7 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-    <Page Include="Libraries\Themes\Styles\StatusStyles.xaml">
+    <Page Include="Libraries\Themes\Styles\StatusStyle.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </Page>
@@ -130,6 +130,9 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Libraries\Motions\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Libraries\Images\VIAS_logo_transparent.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
